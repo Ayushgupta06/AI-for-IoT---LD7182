@@ -1,1 +1,1 @@
-# AI-for-IoT---LD7182
+# AI-for-IoT
